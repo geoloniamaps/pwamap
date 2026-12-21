@@ -19,7 +19,7 @@
     "csv-parse": "^4.8.8",
     "icon-gen": "^3.0.0",
     "next-qrcode": "^2.5.1",
-    "papaparse": "^5.4.1",
+    "papaparse": "^5.7.1",
     "pwa-asset-generator": "^6.0.6",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
