@@ -60,7 +60,7 @@
     "@types/react-infinite-scroller": "^1.2.3",
     "@types/react-router-dom": "^5.3.3",
     "@types/react-stars": "^2.2.1",
-    "axios": "^0.26.1",
+    "axios": "^0.36.0",
     "node-fetch": "2",
     "sass": "^1.49.9",
     "stream-browserify": "^3.0.0",
